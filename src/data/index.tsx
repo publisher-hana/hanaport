@@ -23,7 +23,7 @@ const portData = [
         title:"[매물사이트] 사용자 및 중개사 관리자",
         link:"//publisher-hana.github.io/realhouse-mb/",
         device:"mobile",  
-        skill:"React & HTML5 & CSS3",
+        skill:"Vue & HTML5 & CSS3",
         date: "2023.06~2023.10",
         pc_img: require("../images/work/mb_realhouse2.png"),
         alt: "매물사이트 모바일 이미지"
@@ -32,7 +32,7 @@ const portData = [
       title:"[매물사이트] 사용자 및 중개사 관리자",
       link:"//publisher-hana.github.io/realhouse-pc/",
       device:"pc",  
-      skill:"React & HTML5 & CSS3",
+      skill:"Vue & HTML5 & CSS3",
       date: "2023.01~2023.08",
       pc_img: require("../images/work/pc_realhouse2.png"),
       alt: "매물사이트 PC 이미지"
