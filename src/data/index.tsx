@@ -24,7 +24,7 @@ const portData = [
         link:"//publisher-hana.github.io/realhouse-mb/",
         device:"mobile",  
         skill:"Vue & HTML5 & CSS3",
-        date: "2023.06~2023.10",
+        date: "2023.06~2023.12",
         pc_img: require("../images/work/mb_realhouse2.png"),
         alt: "매물사이트 모바일 이미지"
     },
@@ -33,26 +33,16 @@ const portData = [
       link:"//publisher-hana.github.io/realhouse-pc/",
       device:"pc",  
       skill:"Vue & HTML5 & CSS3",
-      date: "2023.01~2023.08",
+      date: "2023.06~2023.12",
       pc_img: require("../images/work/pc_realhouse2.png"),
       alt: "매물사이트 PC 이미지"
-    },
-    {
-        title:"[팜빌] 약사 커뮤니티",
-        link:"//publisher-hana.github.io/pharm-app/",
-        device:"pc",
-        skill:"TypeScript & React & Emotion",
-        date: "2022.11~2023.02",
-        pc_img: require("../images/work/pc_pharm.png"),
-        alt: "팜빌 PC 이미지",
-        pr_intro:"https://www.notion.so/21d32e8edf1a80a99a37f40e9484c8ef?source=copy_link"
     },
     {
         title:"[베터빌] 수의사 커뮤니티",
         link:"//lhn1208.github.io/react_vetter/",
         device:"pc",
         skill:"TypeScript & React & Emotion",
-        date: "2022.08~2022.10",
+        date: "2022.05~2023.02",
         pc_img: require("../images/work/pc_vet.png"),
         alt: "베터빌 PC 이미지",
         pr_intro:"https://www.notion.so/20732e8edf1a80d199c0cd9b18bf1066?source=copy_link"
@@ -62,7 +52,7 @@ const portData = [
       link:"//lhn1208.github.io/react_remembered/",
       device:"responsive",
       skill:"React & Style Component",
-      date: "2022.04~2022.08",
+      date: "2022.01~2022.04",
       pc_img: require("../images/work/pc_remembered.png"),
       mb_img: require("../images/work/mb_remembered.png"),
       alt: "온라인 추모관 이미지",
@@ -97,6 +87,16 @@ const portData = [
     //     mb_img:  require("../images/work/mb_sunbest.png"),
     //     alt: "선베스트 이미지"
     // },
+      {
+          title:"[팜빌] 약사 커뮤니티",
+          link:"//publisher-hana.github.io/pharm-app/",
+          device:"pc",
+          skill:"TypeScript & React & Emotion",
+          date: "2021.12~2023.02",
+          pc_img: require("../images/work/pc_pharm.png"),
+          alt: "팜빌 PC 이미지",
+          pr_intro:"https://www.notion.so/21d32e8edf1a80a99a37f40e9484c8ef?source=copy_link"
+      },
       {
         title:"[더샵몰] 약사들의 약국몰",
         link:"//lhn1208.github.io/myport/demo/ids/shop/renewal/html/guide.html",
