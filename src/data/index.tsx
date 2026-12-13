@@ -4,7 +4,7 @@ const portData = [
         link:"//www.kics.go.kr/?menuCd=Main",
         device:"responsive",
         skill:"HTML5 & CSS3 & Websquare & jQuery & Javascript",
-        date: "2023.06~2024.10",
+        date: "2023.07~2024.10",
         pc_img:  require("../images/work/pc_crime.png"),
         mb_img:  require("../images/work/mb_crime.png"),
         alt: "형사사법포털 이미지"
@@ -14,19 +14,10 @@ const portData = [
       link:"https://www.kics.go.kr/vs/?menuCd=Main",
       device:"responsive",
       skill:"HTML5 & CSS3 & Websquare & jQuery & Javascript",
-      date: "2023.06~2024.10",
+      date: "2023.07~2024.10",
       pc_img:  require("../images/work/pc_vs.png"),
       mb_img:  require("../images/work/mb_vs.png"),
       alt: "형사사법포털 이미지"
-    },
-    {
-        title:"[매물사이트] 사용자 및 중개사 관리자",
-        link:"//publisher-hana.github.io/realhouse-mb/",
-        device:"mobile",  
-        skill:"Vue & HTML5 & CSS3",
-        date: "2023.06~2023.12",
-        pc_img: require("../images/work/mb_realhouse2.png"),
-        alt: "매물사이트 모바일 이미지"
     },
     {
       title:"[매물사이트] 사용자 및 중개사 관리자",
@@ -36,6 +27,15 @@ const portData = [
       date: "2023.06~2023.12",
       pc_img: require("../images/work/pc_realhouse2.png"),
       alt: "매물사이트 PC 이미지"
+    },
+    {
+        title:"[매물사이트] 사용자 및 중개사 관리자",
+        link:"//publisher-hana.github.io/realhouse-mb/",
+        device:"mobile",  
+        skill:"Vue & HTML5 & CSS3",
+        date: "2023.06~2023.12",
+        pc_img: require("../images/work/mb_realhouse2.png"),
+        alt: "매물사이트 모바일 이미지"
     },
     {
         title:"[베터빌] 수의사 커뮤니티",
