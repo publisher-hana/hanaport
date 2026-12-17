@@ -20,7 +20,7 @@ const Study = ()  =>{
                 <figure className='img'><img src={nail} alt='' /></figure>
                 <dl>
                   <dt>Nail Salon Game</dt>
-                  <dd>Game Created with AI</dd>
+                  <dd>AI활용한 게임 제작</dd>
                 </dl>
               </a>
             </li>
