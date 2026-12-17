@@ -5,6 +5,7 @@ import gsapImg from '../images/study_gsap.jpg'
 import fasatEat from  '../images/study_fast_eat.jpg'
 import ciya from  '../images/ciyatrip.jpg'
 import study from  '../images/pop-study.png'
+import nail from '../images/game_nail.png'
 import { Section, SecTittle } from "styles/common.style"
 
 const Study = ()  =>{
@@ -14,6 +15,15 @@ const Study = ()  =>{
         <Section>
           <SecTittle white data-aos="zoom-out-down">My Study</SecTittle>
           <MyStudyUl className="study-list">
+            <li data-aos="flip-left">
+              <a href='https://publisher-hana.github.io/nailgame/' target='_blank' rel="noopener noreferrer">
+                <figure className='img'><img src={nail} alt='' /></figure>
+                <dl>
+                  <dt>Nail Salon Game</dt>
+                  <dd>Game Created with AI</dd>
+                </dl>
+              </a>
+            </li>
             <li data-aos="flip-left">
               <a href='https://publisher-hana.github.io/pop-study/' target='_blank' rel="noopener noreferrer">
                 <figure className='img'><img src={study} alt='' /></figure>
