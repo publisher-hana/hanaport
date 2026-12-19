@@ -25,6 +25,15 @@ const Study = ()  =>{
               </a>
             </li>
             <li data-aos="flip-left">
+              <a href='https://publisher-hana.github.io/llmciya/' target='_blank' rel="noopener noreferrer">
+                <figure className='img'><img src={ciya} alt='' /></figure>
+                <dl>
+                  <dt>Trip WebSite</dt>
+                  <dd>LLM & React활용</dd>
+                </dl>
+              </a>
+            </li>
+            <li data-aos="flip-left">
               <a href='https://publisher-hana.github.io/pop-study/' target='_blank' rel="noopener noreferrer">
                 <figure className='img'><img src={study} alt='' /></figure>
                 <dl>
@@ -33,7 +42,7 @@ const Study = ()  =>{
                 </dl>
               </a>
             </li>
-            <li data-aos="flip-left">
+            {/* <li data-aos="flip-left">
               <a href='https://publisher-hana.github.io/ciyatrip/' target='_blank' rel="noopener noreferrer">
                 <figure className='img'><img src={ciya} alt='' /></figure>
                 <dl>
@@ -41,7 +50,7 @@ const Study = ()  =>{
                   <dd>React & Typescript & Tailwind</dd>
                 </dl>
               </a>
-            </li>
+            </li> */}
             <li data-aos="flip-left">
               <a href='https://publisher-hana.github.io/vue-fast-eat/' target='_blank' rel="noopener noreferrer">
                 <figure className='img'><img src={fasatEat} alt='' /></figure>
