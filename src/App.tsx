@@ -1,7 +1,7 @@
 import "./styles/base.css";
 import "./styles/animation.css";
 import { Home } from 'Home';
-import {  HashRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
 import { Portfolio } from "Portfolio";
 import { Header } from "Header";
 import { Footer } from "Footer";
@@ -28,8 +28,7 @@ function App() {
   },[])
   return (
    <>
-     {/* <BrowserRouter basename="/react_port"> */}
-    <Router> 
+    <Router basename="/hanaport">
       <Header />
       <ScrollToTop />
       <Routes>  
